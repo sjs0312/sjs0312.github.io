@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>登录</title>
+
+  <link href="/lib/font-awesome/css/font-awesome.min.css?v=4.6.2" rel="stylesheet" type="text/css" />
+  <link href="/css/main.css?v=5.1.4" rel="stylesheet" type="text/css" />
+  <link href="/css/auth/login.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="page-login" lang="zh-CN">
+  <div class="container sidebar-position-left page-home">
+    <div class="headband"></div>
+
+    <header id="header" class="header">
+      <div class="header-inner">
+        <div class="site-brand-wrapper">
+          <div class="site-meta">
+            <div class="custom-logo-site-title">
+              <a href="/" class="brand" rel="start">
+                <span class="logo-line-before"><i></i></span>
+                <span class="site-title">Maisie's Blog</span>
+                <span class="logo-line-after"><i></i></span>
+              </a>
+            </div>
+            <p class="site-subtitle">不忘初心 方得始终</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          <div id="content" class="content">
+            <div class="login-card">
+              <div class="login-card__header">
+                <h2 class="login-card__title">登录</h2>
+                <p class="login-card__desc">支持账号密码与手机号短信验证码</p>
+              </div>
+
+              <div class="login-tabs" role="tablist" aria-label="登录方式">
+                <button class="login-tab is-active" type="button" data-tab="password" role="tab" aria-selected="true">账号密码</button>
+                <button class="login-tab" type="button" data-tab="sms" role="tab" aria-selected="false">短信验证码</button>
+              </div>
+
+              <form id="password-form" class="login-form is-active" autocomplete="on">
+                <label class="login-field">
+                  <span class="login-field__label">账号</span>
+                  <input class="login-field__input" name="username" type="text" placeholder="请输入账号" required />
+                </label>
+                <label class="login-field">
+                  <span class="login-field__label">密码</span>
+                  <input class="login-field__input" name="password" type="password" placeholder="请输入密码" required />
+                </label>
+                <button class="login-btn" type="submit">
+                  <i class="fa fa-sign-in"></i>
+                  登录
+                </button>
+              </form>
+
+              <form id="sms-form" class="login-form" autocomplete="on">
+                <label class="login-field">
+                  <span class="login-field__label">手机号</span>
+                  <input class="login-field__input" name="phone" type="tel" inputmode="tel" placeholder="请输入手机号" required />
+                </label>
+
+                <div class="login-field login-field--row">
+                  <label class="login-field__rowItem">
+                    <span class="login-field__label">验证码</span>
+                    <input class="login-field__input" name="code" type="text" inputmode="numeric" pattern="[0-9]{4,8}" placeholder="请输入验证码" required />
+                  </label>
+                  <button id="send-code-btn" class="login-btn login-btn--ghost" type="button">发送验证码</button>
+                </div>
+
+                <button class="login-btn" type="submit">
+                  <i class="fa fa-mobile"></i>
+                  登录
+                </button>
+              </form>
+
+              <div id="login-msg" class="login-msg" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-inner">
+        <div class="copyright">&copy; <span>2018</span>
+          <span class="with-love"><i class="fa fa-user"></i></span>
+          <span class="author">Maisie Sun</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/js/auth/login.js"></script>
+</body>
+</html>
